@@ -1,1 +1,69 @@
-ewogICJ1cGRhdGVkIjogIjIwMjYtMTItMTAiLAogICJub3RlIjogIkN1cmF0ZWQgZnJvbSBGYWNlYm9vayB2aWEgU29tJ3MgY29ubmVjdGVkIGFjY291bnQgKEJodXdhbiBQeWFrdXJlbCB0aW1lbGluZSArIE9oaW8gTmVwYWxpIENvbW11bml0eSBncm91cCkgcGx1cyBtYW51YWwgZW50cmllcyBmb3IgcGFnZXMgdGhlIGFjY291bnQgY2Fubm90IHJlYWNoLiBSZWdlbmVyYXRlIHdpdGggc3luY19mYWNlYm9vay5weS4iLAogICJpdGVtcyI6IFsKICAgIHsKICAgICAgInNvdXJjZSI6ICJCaHV3YW4gUHlha3VyZWwgKEZhY2Vib29rKSIsCiAgICAgICJ0aXRsZSI6ICJPdXIgQWR1bHQgQmFza2V0YmFsbCBPcGVuIEd5bSBpcyB0aGUgcGVyZmVjdCBvcHBvcnR1bml0eSBmb3IgeW91IGluIG91ciBkcm9wLWluIGVudmlyb25tZW50LiBBbGwgc2tpbGwgbGV2ZWxzIGFyZSB3ZWxjb21lLCBhcyB0aGlzIG9wZW4gZ3ltIHNlc3Npb24gcHJvdmlkZXMgYWNjIiwKICAgICAgImRhdGUiOiAiMjAyNi0xMi0wOCIsCiAgICAgICJsaW5rIjogImh0dHBzOi8vZmFjZWJvb2suY29tLzEwMDAyMzAxODc0MjM0OS9wb3N0cy9wZmJpZDAya1RhY2FGdGdvQjRnOXl4TkQyZUZpaHhHa1hpeWRqNWNocFRFdmpkNThxVGR3SFZINThnekNoQWducWZpTDExNWwvIiwKICAgICAgImtpbmQiOiAiZXZlbnQiCiAgICB9LAogICAgewogICAgICAic291cmNlIjogIkJodXdhbiBQeWFrdXJlbCAoRmFjZWJvb2spIiwKICAgICAgInRpdGxlIjogIlJleW5vbGRzYnVyZyB0cmVlIGxpZ2h0aW5nISIsCiAgICAgICJkYXRlIjogIjIwMjYtMTItMDUiLAogICAgICAibGluayI6ICJodHRwczovL2ZhY2Vib29rLmNvbS8xMDAwMjMwMTg3NDIzNDkvcG9zdHMvcGZiaWQwQ1RMV1dqWldqSDRXTGRmUGtDRXh4bWNUMWY5UmZoN2loU2pzQ0RRb3gyanVac0UzZWtnSDVyQWtSalR1dmFUVWwvIiwKICAgICAgImtpbmQiOiAiZXZlbnQiCiAgICB9LAogICAgewogICAgICAic291cmNlIjogIkJodXdhbiBQeWFrdXJlbCAoRmFjZWJvb2spIiwKICAgICAgInRpdGxlIjogIkNlbGVicmF0aW5nIGhvbGlkYXlzIGFjcm9zcyB0aGUgd29sZCEiLAogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTA1IiwKICAgICAgImxpbmsiOiAiaHR0cHM6Ly9mYWNlYm9vay5jb20vMTAwMDIzMDE4NzQyMzQ5L3Bvc3RzL3BmYmlkMDJFMlJBSlk3UFpHSnVCUVNUQXQzZmM5Z01hWEdWTXVYaTdzdnd4TWNnOW04SlZrenh1TlN3MzRnbXMxZnBKdFRkbC8iLAogICAgICAia2luZCI6ICJldmVudCIKICAgIH0sCiAgICB7CiAgICAgICJzb3VyY2UiOiAiQmh1d2FuIFB5YWt1cmVsIChGYWNlYm9vaykiLAogICAgICAidGl0bGUiOiAiRHIuIE1hcnRpbiBMdXRoZXIgS2luZyBKci4gTGVnYWN5IFNjaG9sYXJzaGlwIDIwMjciLAogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTAzIiwKICAgICAgImxpbmsiOiAiaHR0cHM6Ly9mYWNlYm9vay5jb20vMTAwMDIzMDE4NzQyMzQ5L3Bvc3RzL3BmYmlkMFZhYnc3enNrRlpqZW5xNFI4RTZtSDEyR21pTmZRWEM1OFR3S00xODRYUlNOc2ZrZlZ0eXI0dFJKZ2lMYUtXWGdsLyIsCiAgICAgICJraW5kIjogImV2ZW50IgogICAgfSwKICAgIHsKICAgICAgInNvdXJjZSI6ICJCaHV3YW4gUHlha3VyZWwgKEZhY2Vib29rKSIsCiAgICAgICJ0aXRsZSI6ICJUaGVyZSBhcmUgc29tZSBzaWduaWZpY2FudCBjaGFuZ2VzIHRvIE9oaW8gTWVkaWNhaWQgcnVsZXMuIFRoZSBuZXcgTWVkaWNhaWQgcnVsZXMgYXJlIGFmZmVjdGluZyBtYW55IG5laWdoYm9ycyBhbmQgZmFtaWxpZXMuIFRoZSBuZXcgd29yayByZXF1aXJlbWVudCBpcyBhbm90aGVyIiwKICAgICAgImRhdGUiOiAiMjAyNi0xMi0wMyIsCiAgICAgICJsaW5rIjogImh0dHBzOi8vZmFjZWJvb2suY29tLzEwMDAyMzAxODc0MjM0OS9wb3N0cy9wZmJpZDBQRno1M2VFS2lMcHNzMTFBS3J2amtBN0pmQWZVVXBqc1NSbXhjNnVjYlIzRUhvN01ndE5CUGFGdFROQnpSSmR1bC8iLAogICAgICAia2luZCI6ICJldmVudCIKICAgIH0sCiAgICB7CiAgICAgICJzb3VyY2UiOiAiQmh1d2FuIFB5YWt1cmVsIChGYWNlYm9vaykiLAogICAgICAidGl0bGUiOiAiUGxlYXNlIGpvaW4gbWUgTElWRSBvbiBXZWRuZXNkYXksIERlY2VtYmVyIDE2IChFU1QpL1RodXJzZGF5LCBEZWNlbWJlciAxNyAoQmh1dGFuIFRpbWUpLCBvbiB0aGUgb2NjYXNpb24gb2YgdGhlIHNvLWNhbGxlZCBOYXRpb25hbCBEYXkgb2YgQmh1dGFuLiIsCiAgICAgICJkYXRlIjogIjIwMjYtMTItMDMiLAogICAgICAibGluayI6ICJodHRwczovL2ZhY2Vib29rLmNvbS8xMDAwMjMwMTg3NDIzNDkvcG9zdHMvcGZiaWQwakh5cDYyY01ac3Q3a3QyQ0JRYXU4MThmQzRkS0R2MzR4ZnhXWncxU2FZbkVDakxOOFFpWERLY2ZTWVNYaDhxQmwvIiwKICAgICAgImtpbmQiOiAiZXZlbnQiCiAgICB9LAogICAgewogICAgICAic291cmNlIjogIkJodXdhbiBQeWFrdXJlbCAoRmFjZWJvb2spIiwKICAgICAgInRpdGxlIjogIk91ciBuZXh0IGZyZWUgbGVnYWwgYWlkIGNsaW5pYyB3aWxsIGJlIG9uLCBUaHVyc2RheSBEZWNlbWJlciAxN3RoIHN0YXJ0aW5nIGF0IDU6MDAgUE0gQWRkcnJzczotIDEyOTkgTWNOYXVnaHRlbiBSZCIsCiAgICAgICJkYXRlIjogIjIwMjYtMTItMDIiLAogICAgICAibGluayI6ICJodHRwczovL2ZhY2Vib29rLmNvbS8xMDAwMjMwMTg3NDIzNDkvcG9zdHMvcGZiaWQwMkpFSFE3NlM4Y0RWdWpUclBxREVvNGU5d00xSjRONHA0WXdjOVl0ZXpTd3ExRGJNUEp1WTZNanJpWDZMY1dLTEZsLyIsCiAgICAgICJraW5kIjogImV2ZW50IgogICAgfSwKICAgIHsKICAgICAgInNvdXJjZSI6ICJCaHV3YW4gUHlha3VyZWwgKEZhY2Vib29rKSIsCiAgICAgICJ0aXRsZSI6ICJUaGUgQ2l0eSBvZiBDb2x1bWJ1cyBEZXBhcnRtZW50IG9mIE5laWdoYm9yaG9vZHMgaXMgaG9zdGluZyBGcm9tIElkZWEgdG8gU3BlZWNoLCBhIGZyZWUsIGludGVyYWN0aXZlIHNwZWVjaCBwcmVwYXJhdGlvbiB3b3Jrc2hvcCBmb3Igc3R1ZGVudHMgaW4gZ3JhZGVzIEvigJMxMi4gV2giLAogICAgICAiZGF0ZSI6ICIyMDI2LTEyLTAxIiwKICAgICAgImxpbmsiOiAiaHR0cHM6Ly9mYWNlYm9vay5jb20vMTAwMDIzMDE4NzQyMzQ5L3Bvc3RzL3BmYmlkMEZVd3VWcnBEUEw5ZmlIZ3drRHdHWDJaTERuNVZSb2J2Q2JzTmJaa0JFODlRTks2Z0xScTNXSFhZakxMR2tCTHNsLyIsCiAgICAgICJraW5kIjogImV2ZW50IgogICAgfSwKICAgIHsKICAgICAgImRhdGUiOiAiMjAyNi0xMi0xNSIsCiAgICAgICJraW5kIjogImV2ZW50IiwKICAgICAgImxpbmsiOiAiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL2JjY29oLm9yZy9wb3N0cy9wZmJpZDB1U1E0WWlBZHNQNkhNNlNVekNtemRBaERwUWdaNEpDQUo0N0VEOUFzd1dTMko4end4OVByRHVMdUI1ZWl2NHFibCIsCiAgICAgICJzb3VyY2UiOiAiQkNDTyAoRmFjZWJvb2spIiwKICAgICAgInRpdGxlIjogIk1lbW9yeSBpbiBFeGlsZSDigJQgY2hpbGRyZW4ncyBhcnR3b3JrIGZyb20gTmVwYWxlc2UgcmVmdWdlZSBjYW1wcywgc2hvd2luZyBEZWNlbWJlciAxNS0xOSBhdCBFbGV2YXRlIE5vcnRobGFuZCIKICAgIH0KICBdCn0=
+{
+  "updated": "2026-12-10",
+  "note": "Curated from Facebook via Som's connected account (Bhuwan Pyakurel timeline + Ohio Nepali Community group) plus manual entries for pages the account cannot reach. Regenerate with sync_facebook.py.",
+  "items": [
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Our Adult Basketball Open Gym is the perfect opportunity for you in our drop-in environment. All skill levels are welcome, as this open gym session provides acc",
+      "date": "2026-12-08",
+      "link": "https://facebook.com/100023018742349/posts/pfbid02kTacaFtgoB4g9yxND2eFihxGkXiydj5chpTEvjd58qTdwHVH58gzChAgnqfiL115l/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Reynoldsburg tree lighting!",
+      "date": "2026-12-05",
+      "link": "https://facebook.com/100023018742349/posts/pfbid0CTLWWjZWjH4WLdfPkCExxmcT1f9Rfh7ihSjsCDQox2juZsE3ekgH5rAkRjTuvaTUl/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Celebrating holidays across the wold!",
+      "date": "2026-12-05",
+      "link": "https://facebook.com/100023018742349/posts/pfbid02E2RAJY7PZGJuBQSTAt3fc9gMaXGVMuXi7svwxMcg9m8JVkzxuNSw34gms1fpJtTdl/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Dr. Martin Luther King Jr. Legacy Scholarship 2027",
+      "date": "2026-12-03",
+      "link": "https://facebook.com/100023018742349/posts/pfbid0Vabw7zskFZjenq4R8E6mH12GmiNfQXC58TwKM184XRSNsfkfVtyr4tRJgiLaKWXgl/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "There are some significant changes to Ohio Medicaid rules. The new Medicaid rules are affecting many neighbors and families. The new work requirement is another",
+      "date": "2026-12-03",
+      "link": "https://facebook.com/100023018742349/posts/pfbid0PFz53eEKiLpss11AKrvjkA7JfAfUUpjsSRmxc6ucbR3EHo7MgtNBPaFtTNBzRJdul/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Please join me LIVE on Wednesday, December 16 (EST)/Thursday, December 17 (Bhutan Time), on the occasion of the so-called National Day of Bhutan.",
+      "date": "2026-12-03",
+      "link": "https://facebook.com/100023018742349/posts/pfbid0jHyp62cMZst7kt2CBQau818fC4dKDv34xfxWZw1SaYnECjLN8QiXDKcfSYSXh8qBl/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "Our next free legal aid clinic will be on, Thursday December 17th starting at 5:00 PM Addrrss:- 1299 McNaughten Rd",
+      "date": "2026-12-02",
+      "link": "https://facebook.com/100023018742349/posts/pfbid02JEHQ76S8cDVujTrPqDEo4e9wM1J4N4p4Ywc9YtezSwq1DbMPJuY6MjriX6LcWKLFl/",
+      "kind": "event"
+    },
+    {
+      "source": "Bhuwan Pyakurel (Facebook)",
+      "title": "The City of Columbus Department of Neighborhoods is hosting From Idea to Speech, a free, interactive speech preparation workshop for students in grades K–12. Wh",
+      "date": "2026-12-01",
+      "link": "https://facebook.com/100023018742349/posts/pfbid0FUwuVrpDPL9fiHgwkDwGX2ZLDn5VRobvCbsNbZkBE89QNK6gLRq3WHXYjLLGkBLsl/",
+      "kind": "event"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "event",
+      "link": "https://www.facebook.com/bccoh.org/posts/pfbid0uSQ4YiAdsP6HM6SUzCmzdAhDpQgZ4JCAJ47ED9AswWS2J8zwx9PrDuLuB5eiv4qbl",
+      "source": "BCCO (Facebook)",
+      "title": "Memory in Exile — children's artwork from Nepalese refugee camps, showing December 15-19 at Elevate Northland"
+    }
+  ]
+}
